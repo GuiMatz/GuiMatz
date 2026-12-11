@@ -1,8 +1,14 @@
+<div align="center">
 
+<img src="assets/header.svg" alt="Guilherme Matzembacker: jogos, bots e sites completos, do banco de dados à interface" width="100%">
+
+<img src="https://img.shields.io/badge/Python-0d1210?style=flat-square&logo=python&logoColor=3fb27f" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-0d1210?style=flat-square&logo=javascript&logoColor=3fb27f" alt="JavaScript"> <img src="https://img.shields.io/badge/Java-0d1210?style=flat-square&logo=openjdk&logoColor=3fb27f" alt="Java"> <img src="https://img.shields.io/badge/Node.js-0d1210?style=flat-square&logo=nodedotjs&logoColor=3fb27f" alt="Node.js"> <img src="https://img.shields.io/badge/discord.py-0d1210?style=flat-square&logo=discord&logoColor=3fb27f" alt="discord.py"> <img src="https://img.shields.io/badge/SQLite-0d1210?style=flat-square&logo=sqlite&logoColor=3fb27f" alt="SQLite"> <img src="https://img.shields.io/badge/Git-0d1210?style=flat-square&logo=git&logoColor=3fb27f" alt="Git">
+
+<a href="https://www.linkedin.com/in/guilherme-matzembacker-017239327/">LinkedIn</a> · <a href="mailto:gmatzemb@gmail.com">E-mail</a>
+
+</div>
 
 Estudante de **Ciência da Computação na Unisinos**. Faço jogos, bots e sites completos, do banco de dados à interface: um simulador geopolítico em JavaScript, um jogo de técnico de futebol em Java e bots em Python usados todos os dias por comunidades no Discord.
-
-**Procuro estágio ou vaga júnior.** 📫 [gmatzemb@gmail.com](mailto:gmatzemb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-matzembacker-017239327/)
 
 ## Projetos
 
@@ -46,19 +52,13 @@ Bot de comunidade para Discord: rankings, perfis, níveis, patentes, tags e retr
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/GuiMatz/premier-league-ios-site"><img src="assets/premier-league-ios.gif" alt="Navegação pelo site da Premier League IOS" width="100%"></a>
+</td>
+<td width="50%" valign="top">
 
 ### Premier League IOS: [site](https://github.com/GuiMatz/premier-league-ios-site) + [bot](https://github.com/GuiMatz/premier-league-ios-bot)
 Liga de Cartola FC entre amigos com site próprio (parciais ao vivo, estatísticas, times e história desde 2023) e um bot que processa as rodadas e publica os dados que o site consome.
 
 `JavaScript` `Vercel` `Python` `discord.py`
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/GuiMatz/pulsewv"><img src="assets/pulsewv.gif" alt="PulseWV: visualizer reagindo à música" width="100%"></a>
-
-### [PulseWV](https://github.com/GuiMatz/pulsewv)
-Visualizer de música no navegador: arquivo, link do YouTube ou microfone viram um vídeo animado, com 11 estilos prontos, camadas e efeitos, e exportação em MP4 até 4K.
-
-`JavaScript` `Canvas` `Web Audio` `WebCodecs`
 </td>
 </tr>
 </table>
