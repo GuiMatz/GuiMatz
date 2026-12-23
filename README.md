@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Guilherme Matzembacker: jogos, bots e sites completos, do banco de dados à interface" width="100%">
+<img src="assets/topo.webp" alt="Guilherme Matzembacker: jogos, bots e sites completos, do banco de dados à interface" width="100%">
 
-<img src="https://img.shields.io/badge/Python-0d1210?style=flat-square&logo=python&logoColor=3fb27f" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-0d1210?style=flat-square&logo=javascript&logoColor=3fb27f" alt="JavaScript"> <img src="https://img.shields.io/badge/Java-0d1210?style=flat-square&logo=openjdk&logoColor=3fb27f" alt="Java"> <img src="https://img.shields.io/badge/Node.js-0d1210?style=flat-square&logo=nodedotjs&logoColor=3fb27f" alt="Node.js"> <img src="https://img.shields.io/badge/discord.py-0d1210?style=flat-square&logo=discord&logoColor=3fb27f" alt="discord.py"> <img src="https://img.shields.io/badge/SQLite-0d1210?style=flat-square&logo=sqlite&logoColor=3fb27f" alt="SQLite"> <img src="https://img.shields.io/badge/Git-0d1210?style=flat-square&logo=git&logoColor=3fb27f" alt="Git">
+<img src="https://img.shields.io/badge/Python-1a0a12?style=flat-square&logo=python&logoColor=ff5a5f" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-1a0a12?style=flat-square&logo=javascript&logoColor=ff5a5f" alt="JavaScript"> <img src="https://img.shields.io/badge/Java-1a0a12?style=flat-square&logo=openjdk&logoColor=ff5a5f" alt="Java"> <img src="https://img.shields.io/badge/Node.js-1a0a12?style=flat-square&logo=nodedotjs&logoColor=ff5a5f" alt="Node.js"> <img src="https://img.shields.io/badge/discord.py-1a0a12?style=flat-square&logo=discord&logoColor=ff5a5f" alt="discord.py"> <img src="https://img.shields.io/badge/SQLite-1a0a12?style=flat-square&logo=sqlite&logoColor=ff5a5f" alt="SQLite"> <img src="https://img.shields.io/badge/Git-1a0a12?style=flat-square&logo=git&logoColor=ff5a5f" alt="Git">
 
 <a href="https://www.linkedin.com/in/guilherme-matzembacker-017239327/">LinkedIn</a> · <a href="mailto:gmatzemb@gmail.com">E-mail</a>
 
